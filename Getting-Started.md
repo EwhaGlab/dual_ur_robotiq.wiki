@@ -3,7 +3,7 @@ Unbuntu 18.04 with ROS melodic, RT kernel version 5.2.21
 
 ## Prerequisites
 
-Install Ubuntu and install real-time kernel.
+Install Ubuntu and install real-time kernel.   
 Install ROS following instructions provided [here]().  
 Install Universal_Robots_ROS_Driver following instructions provided [here](https://github.com/UniversalRobots/Universal_Robots_ROS_Driver).  
 
