@@ -4,7 +4,7 @@
 |  :---------------: | :-------------: | :-------------: |
 |  192.168.1.2       |  255.255.255.0  |  192.168.1.1    |
    
-2.Add following lines to ~/.bashrc:  
+2. Add following lines to ~/.bashrc:  
 ```sh
 export ROS_IP=192.168.1.2
 export ROS_MASTER_URI=http://$ROS_IP:11311
