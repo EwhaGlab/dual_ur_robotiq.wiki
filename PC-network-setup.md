@@ -1,8 +1,7 @@
 PC is ROS_MASTER. Connect your PC and router with wired cable and manually setup the PC network as below:  
-
-	|  Address           | Netmask         | Gateway         |
-	|  :---------------: | :-------------: | :-------------: |
-	|  192.168.1.2       |  255.255.255.0  |  192.168.1.1    |
+|  Address           | Netmask         | Gateway         |
+|  :---------------: | :-------------: | :-------------: |
+|  192.168.1.2       |  255.255.255.0  |  192.168.1.1    |
    
 Add following lines to ~/.bashrc:  
   ```sh
