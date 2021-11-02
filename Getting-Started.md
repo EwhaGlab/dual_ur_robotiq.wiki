@@ -13,6 +13,8 @@ Use a router with more than 5 ports. I failed to use wifi network.
 I will use 192.168.1.* IPs for NW connection. Set the router IP like below.   
 
 1. 192.168.0.1에 접속해서 Advanced Setup > LAN Setup의 LAN IP를 192.168.0.1 에서 192.168.1.1로 변경   
+![](https://github.com/yaesolKim/dual_arm/tree/main/etc/img/router_1.png)  
+
 2. Apply 후 공유기 재부팅   
 3. 192.168.1.1에 접속해서 아래와 같이 변경된 IP 확인   
 
