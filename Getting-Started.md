@@ -14,7 +14,7 @@ I tried to follow the UR ROS package description ([here](https://github.com/Univ
 ## Network Setup   
 
 1. [Router Setup](https://github.com/yaesolKim/dual_arm/wiki/Network-Router-Setup)   
-2. [ROS_MASTER PC Setup]()   
+2. [ROS_MASTER PC Setup](https://github.com/yaesolKim/dual_arm/wiki/PC-network-setup)   
 
 
 
