@@ -1,0 +1,14 @@
+## Yaesol's environment
+Unbuntu 18.04 with ROS melodic, RT kernel version 5.2.21  
+
+## Prerequisites
+
+Install Ubuntu and install real-time kernel.
+Install ROS following instructions provided [here]().  
+Install Universal_Robots_ROS_Driver following instructions provided [here](https://github.com/UniversalRobots/Universal_Robots_ROS_Driver).  
+
+## Network Setup  
+Use a router with more than 5 ports. I failed to use wifi network.  
+
+## Setup UR5e robot for remote control
+I tried to follow the UR ROS package description ([here](https://github.com/UniversalRobots/Universal_Robots_ROS_Driver)), but robot PC keep shows "external control connection refused". Instead of using this method, I followed the method [here](https://www.clearpathrobotics.com/assets/guides/melodic/ur/ur_e_setup/ros.html).  
