@@ -1,4 +1,3 @@
-## Network Router Setup  
 Use a router with more than 5 ports. I failed to use wifi network.  
 I will use 192.168.1.* IPs for NW connection. Set the router IP like below.   
 
