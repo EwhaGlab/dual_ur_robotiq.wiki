@@ -1,5 +1,6 @@
 ## Yaesol's environment
-Unbuntu 18.04 with ROS melodic, RT kernel version 5.2.21  
+PC: Unbuntu 18.04 with ROS melodic, RT kernel version 5.2.21  
+Router: ipTIME T5008
 
 ## Prerequisites
 
