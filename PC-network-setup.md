@@ -1,4 +1,3 @@
-## PC network setup  
 PC is ROS_MASTER. Connect your PC and router with wired cable and manually setup the PC network as below:  
 
 	|  Address           | Netmask         | Gateway         |
