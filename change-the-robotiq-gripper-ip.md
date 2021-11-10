@@ -4,4 +4,5 @@
 
 
 2. 윈도우에서 Robotiq User Interface 소프트웨어를 설치하고 실행한다. USB가 잘 꼽혀있으면 자동으로 포트가 나온다. 이를 선택하고, ip주소를 변경한다.
+
 ![image002](https://user-images.githubusercontent.com/6389003/141109956-9d8ef26b-2c83-4d91-ba92-b2bfd3a62765.png)
