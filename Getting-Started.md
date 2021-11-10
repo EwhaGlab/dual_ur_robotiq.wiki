@@ -2,6 +2,14 @@
 PC: Unbuntu 18.04 with ROS melodic, RT kernel version 5.2.21  
 Router: ipTIME T5008
 
+###IP address:
+left arm: 192.168.1.21   
+right arm: 192.168.1.22   
+
+left finger: 192.168.1.11   
+right finger: 192.168.1.12   
+
+
 ## Prerequisites
 
 Install Ubuntu and install real-time kernel.   
