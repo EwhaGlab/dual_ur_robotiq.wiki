@@ -1,5 +1,10 @@
 ## Simulate the robot with moveit!   
 
+```
+roslaunch ur_gazebo ur5e_bringup.launch   
+roslaunch ur5e_moveit_config ur5e_moveit_planning_execution.launch sim:=true   
+roslaunch ur5e_moveit_config moveit_rviz.launch config:=true   
+```
 
 ## Real robot control with moveit!   
 
