@@ -12,9 +12,9 @@ right finger: 192.168.1.12
 
 ## Prerequisites
 
-Install Ubuntu and install real-time kernel.   
-Install ROS following instructions provided [here]().  
-Install Universal_Robots_ROS_Driver following instructions provided [here](https://github.com/UniversalRobots/Universal_Robots_ROS_Driver).  
+1. Install Ubuntu and install real-time kernel.   
+2. Install ROS following instructions provided [here](http://wiki.ros.org/Installation/Ubuntu).  
+3. Install Universal_Robots_ROS_Driver following instructions provided [here](https://github.com/UniversalRobots/Universal_Robots_ROS_Driver).  
 
 ## Enables UR5e robot remote control
 I tried to follow the UR ROS package description ([here](https://github.com/UniversalRobots/Universal_Robots_ROS_Driver)), but robot PC keep shows "external control connection refused". Instead of using this method, I followed the method [here](https://www.clearpathrobotics.com/assets/guides/melodic/ur/ur_e_setup/ros.html).  
