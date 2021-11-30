@@ -16,7 +16,7 @@ right finger: 192.168.1.12
 2. Install ROS following instructions provided [here](http://wiki.ros.org/Installation/Ubuntu).  
 3. Install Universal_Robots_ROS_Driver following instructions [here](https://github.com/UniversalRobots/Universal_Robots_ROS_Driver).  
 4. Install robotiq ros driver following instructions provided(https://github.com/ros-industrial/robotiq).   
-
+5. Install moveit   
 
 
 ## Enables UR5e robot remote control
