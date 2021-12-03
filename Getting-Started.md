@@ -19,6 +19,26 @@ right finger: 192.168.1.12
 5. Install moveit   
 
 
+# create a catkin workspace
+$ mkdir -p catkin_ws/src && cd catkin_ws/src
+
+# clone this driver
+$ git clone https://github.com/yaesolkim/dual_arm.git
+
+# install dependencies
+$ sudo apt update -qq
+$ rosdep update
+$ rosdep install --from-paths src --ignore-src -y
+
+# build the workspace
+$ catkin_make
+
+# activate the workspace (ie: source it)
+$ source devel/setup.bash
+
+
+
+
 ## Enables UR5e robot remote control
 I tried to follow the UR ROS package description ([here](https://github.com/UniversalRobots/Universal_Robots_ROS_Driver)), but robot PC keep shows "external control connection refused". Instead of using this method, I followed the method [here](https://www.clearpathrobotics.com/assets/guides/melodic/ur/ur_e_setup/ros.html).  
 
