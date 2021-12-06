@@ -6,8 +6,7 @@ This wiki aims to give the information needed to use the dual arm ros package fo
 2. [Control Single Arm](https://github.com/yaesolKim/dual_arm/wiki/Single-Arm-Control)  
 3. [Control Dual arm](https://github.com/yaesolKim/dual_arm/wiki/Dual-Arm-Control)  
 
-### Getting Started
-## Build and Compile
+### Build and Compile
 1. Clone this repository
 ```
 mkdir robot_ws && cd robot_ws && mkdir src
