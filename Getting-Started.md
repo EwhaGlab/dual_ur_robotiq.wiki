@@ -18,24 +18,31 @@ right finger: 192.168.1.12
 4. Install robotiq ros driver following instructions provided(https://github.com/ros-industrial/robotiq).   
 5. Install moveit   
 
+### Build and Compile
+1. Create a catkin workspace and clone this repository
+```
+$ mkdir robot_ws && cd robot_ws && mkdir src
+$ catkin_init_workspace
+$ cd src
+$ git clone https://github.com/yaesolKim/dual_ur_robotiq.git
+```
 
-# create a catkin workspace
-$ mkdir -p catkin_ws/src && cd catkin_ws/src
-
-# clone this driver
-$ git clone https://github.com/yaesolkim/dual_arm.git
-
-# install dependencies
+2. Install the dependencies
+```
 $ sudo apt update -qq
 $ rosdep update
-$ rosdep install --from-paths src --ignore-src -y
+$ cd ..
+$ rosdep install --from-paths src --ignore-src -r -y
+```
 
-# build the workspace
+3. Build the workspace
+```
 $ catkin_make
-
-# activate the workspace (ie: source it)
+```
+4. Activate the workspace (ie: source it)
+```
 $ source devel/setup.bash
-
+```
 
 
 
