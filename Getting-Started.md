@@ -1,6 +1,6 @@
-### Yaesol's environment
-PC: Unbuntu 18.04 with ROS melodic, RT kernel version 5.2.21  
-Router: ipTIME T5008
+## Testing environment
+Unbuntu 18.04 with ROS melodic, RT kernel version 5.2.21  
+[Other implementation details](https://github.com/yaesolKim/dual_arm/wiki/implementation)
 
 ## Prerequisites
 
