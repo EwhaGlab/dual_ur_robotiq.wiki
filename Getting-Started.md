@@ -15,6 +15,7 @@ $ mkdir -p robot_ws/src && cd robot_ws/src
 $ catkin_init_workspace
 $ git clone https://github.com/yaesolKim/robotiq.git
 $ git clone https://github.com/yaesolKim/dual_ur_robotiq.git
+$ git clone https://github.com/yaesolKim/Universal_Robots_ROS_Driver.git
 $ git clone https://github.com/ros-controls/ros_controllers.git //optional
 ```
 
