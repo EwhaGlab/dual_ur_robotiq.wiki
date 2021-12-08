@@ -1,6 +1,6 @@
 ## Testing environment
 Unbuntu 18.04 with ROS melodic, RT kernel version 5.2.21  
-[Other implementation details](https://github.com/yaesolKim/dual_arm/wiki/implementation)
+[Other implementation details](https://github.com/yaesolKim/dual_ur_robotiq/wiki/Implementation-detail)
 
 ## Prerequisites
 
