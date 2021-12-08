@@ -13,9 +13,8 @@ Unbuntu 18.04 with ROS melodic, RT kernel version 5.2.21
 ## Build and Compile
 1. Create a catkin workspace and clone this repository
 ```
-$ mkdir robot_ws && cd robot_ws && mkdir src
+$ mkdir -p robot_ws/src && cd robot_ws/src
 $ catkin_init_workspace
-$ cd src
 $ git clone https://github.com/ros-industrial/robotiq.git
 $ git clone https://github.com/ros-controls/ros_controllers.git
 $ git clone https://github.com/yaesolKim/dual_ur_robotiq.git
