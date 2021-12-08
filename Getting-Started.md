@@ -1,4 +1,4 @@
-## Yaesol's environment
+### Yaesol's environment
 PC: Unbuntu 18.04 with ROS melodic, RT kernel version 5.2.21  
 Router: ipTIME T5008
 
@@ -10,7 +10,7 @@ Router: ipTIME T5008
 4. Install robotiq ros driver following instructions provided(https://github.com/ros-industrial/robotiq).   
 5. Install moveit   
 
-### Build and Compile
+## Build and Compile
 1. Create a catkin workspace and clone this repository
 ```
 $ mkdir robot_ws && cd robot_ws && mkdir src
@@ -31,6 +31,7 @@ $ rosdep install --from-paths src --ignore-src -r -y
 ```
 $ catkin_make
 ```
+
 4. Activate the workspace (ie: source it)
 ```
 $ source devel/setup.bash
