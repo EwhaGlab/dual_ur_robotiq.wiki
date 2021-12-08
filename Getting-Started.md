@@ -15,9 +15,9 @@ Unbuntu 18.04 with ROS melodic, RT kernel version 5.2.21
 ```
 $ mkdir -p robot_ws/src && cd robot_ws/src
 $ catkin_init_workspace
-$ git clone https://github.com/ros-industrial/robotiq.git
-$ git clone https://github.com/ros-controls/ros_controllers.git
+$ git clone https://github.com/yaesolKim/robotiq.git
 $ git clone https://github.com/yaesolKim/dual_ur_robotiq.git
+$ git clone https://github.com/ros-controls/ros_controllers.git //optional
 ```
 
 2. Install the dependencies
