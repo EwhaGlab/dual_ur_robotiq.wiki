@@ -12,7 +12,7 @@ Unbuntu 18.04 with ROS melodic, RT kernel version 5.2.21
 1. Create a catkin workspace and clone this repository
 ```
 # source global ros
-$ source /opt/ros/<your_ros_version>/setup.bash
+$ source /opt/ros/melodic/setup.bash
 
 $ mkdir -p robot_ws/src && cd robot_ws
 $ git clone https://github.com/yaesolKim/robotiq.git src/robotiq
