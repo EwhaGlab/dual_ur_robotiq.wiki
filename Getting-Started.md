@@ -6,7 +6,7 @@ Unbuntu 18.04 with ROS melodic, RT kernel version 5.2.21
 
 1. Install Ubuntu and install real-time kernel.   
 2. Install ROS following instructions provided [here](http://wiki.ros.org/Installation/Ubuntu).    
-5. Install moveit   
+5. Install moveit following instructions provided [here](https://moveit.ros.org/install).   
 
 ## Build and Compile
 1. Create a catkin workspace and clone this repository
