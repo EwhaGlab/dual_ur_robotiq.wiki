@@ -18,11 +18,12 @@ $ mkdir -p robot_ws/src && cd robot_ws
 $ git clone https://github.com/yaesolKim/robotiq.git src/robotiq
 $ git clone https://github.com/yaesolKim/dual_ur_robotiq.git src/dual_ur_robotiq
 $ git clone https://github.com/yaesolKim/Universal_Robots_ROS_Driver.git src/Universal_Robots_ROS_Driver
+```
+
 <!--
 # optional
 $ git clone https://github.com/ros-controls/ros_controllers.git src/ros_controllers
 -->
-```
 
 2. Install the dependencies
 ```
