@@ -16,7 +16,7 @@ $ source /opt/ros/melodic/setup.bash
 
 $ mkdir -p robot_ws/src && cd robot_ws
 $ git clone https://github.com/yaesolKim/robotiq.git src/robotiq
-$ git clone https://github.com/yaesolKim/dual_ur_robotiq.git src/dual_ur_robotiq
+$ git clone https://github.com/EwhaGlab/dual_ur_robotiq.git src/dual_ur_robotiq
 $ git clone https://github.com/yaesolKim/Universal_Robots_ROS_Driver.git src/Universal_Robots_ROS_Driver
 ```
 
