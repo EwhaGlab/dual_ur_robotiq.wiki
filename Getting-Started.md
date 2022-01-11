@@ -51,7 +51,7 @@ I tried to follow the UR ROS package description ([here](https://github.com/Univ
 
 1. [Router Setup](https://github.com/EwhaGlab/dual_ur_robotiq/wiki/Network-Router-Setup)   
 2. [ROS_MASTER PC Setup](https://github.com/EwhaGlab/dual_ur_robotiq/wiki/PC-Network-Setup)   
-3. [UR5e Setup](https://github.com/yaesolKim/EwhaGlab/dual_ur_robotiq/wiki/UR5e-Network-Setup)
+3. [UR5e Setup](https://github.com/EwhaGlab/dual_ur_robotiq/wiki/UR5e-Network-Setup)
 3. [Robotiq gripper Setup](https://github.com/EwhaGlab/dual_ur_robotiq/wiki/Gripper-Network-Setup)
 
 
