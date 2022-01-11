@@ -49,17 +49,10 @@ I tried to follow the UR ROS package description ([here](https://github.com/Univ
 
 ## Network Setup   
 
-1. [Router Setup](https://github.com/yaesolKim/dual_arm/wiki/Network-Router-Setup)   
-2. [ROS_MASTER PC Setup](https://github.com/yaesolKim/dual_arm/wiki/PC-Network-Setup)   
-3. [UR5e Setup](https://github.com/yaesolKim/dual_arm/wiki/UR5e-Network-Setup)
-
-
-### IP address:
-left arm: 192.168.1.21   
-right arm: 192.168.1.22   
-
-left finger: 192.168.1.11   
-right finger: 192.168.1.12   
+1. [Router Setup](https://github.com/EwhaGlab/dual_arm/wiki/Network-Router-Setup)   
+2. [ROS_MASTER PC Setup](https://github.com/EwhaGlab/dual_arm/wiki/PC-Network-Setup)   
+3. [UR5e Setup](https://github.com/yaesolKim/EwhaGlab/wiki/UR5e-Network-Setup)
+3. [Robotiq gripper Setup](https://github.com/EwhaGlab/dual_arm/wiki/Gripper-Network-Setup)
 
 
 
