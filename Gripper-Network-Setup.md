@@ -11,8 +11,8 @@
 
 
 ## Set the IPs of the two grippers differently like below   
-left gripper ```192.168.1.11```   
-right gripper ```192.168.1.12```   
+Left gripper ```192.168.1.11```   
+Right gripper ```192.168.1.12```   
 
 <!---
 ## Test the connection
