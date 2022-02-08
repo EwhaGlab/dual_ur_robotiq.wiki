@@ -1,7 +1,16 @@
-##Change the gripper IP
+## Change the gripper IP
 
+1. Open the USB 2.0 cover in the gripper and connect the gripper and PC using a USB cable  
+![image001](https://user-images.githubusercontent.com/6389003/152950755-ea4ffbbb-6ad3-4ae2-a8df-dee0bf5a8cba.png)
+
+2. Change the IP address using Robotiq User Interface software
+
+
+## Set the IP like
 left gripper ```192.168.1.11```   
 right gripper ```192.168.1.12```   
 
-Ping the robot ip to test if you have built connection:
+
+## Test the connection
+Ping the robot ip to test if you have built a connection:
 ``` ping 192.168.0.2```
