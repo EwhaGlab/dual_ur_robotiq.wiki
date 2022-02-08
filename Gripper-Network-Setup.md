@@ -8,7 +8,9 @@
 
 ![image002](https://user-images.githubusercontent.com/6389003/152950855-85719cf4-11e4-47ef-a44c-4f735226e14e.png)
 
-## Set the IP like
+
+
+## Set the IPs of the two grippers differently like below   
 left gripper ```192.168.1.11```   
 right gripper ```192.168.1.12```   
 
