@@ -14,7 +14,8 @@
 left gripper ```192.168.1.11```   
 right gripper ```192.168.1.12```   
 
-
+<!---
 ## Test the connection
 Ping the robot ip to test if you have built a connection:
 ``` ping 192.168.0.2```
+-->
