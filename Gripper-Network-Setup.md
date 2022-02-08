@@ -1,3 +1,5 @@
+##Change the gripper IP
+
 left gripper ```192.168.1.11```   
 right gripper ```192.168.1.12```   
 
