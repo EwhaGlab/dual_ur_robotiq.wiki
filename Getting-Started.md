@@ -11,12 +11,12 @@ Unbuntu 18.04 with ROS melodic, RT kernel version 5.2.21
 1. Create a catkin workspace and clone this repository
 ```
 # source global ros
-$ source /opt/ros/melodic/setup.bash
+source /opt/ros/melodic/setup.bash
 
-$ mkdir -p robot_ws/src && cd robot_ws
-$ git clone https://github.com/yaesolKim/robotiq.git src/robotiq
-$ git clone https://github.com/EwhaGlab/dual_ur_robotiq.git src/dual_ur_robotiq
-$ git clone https://github.com/yaesolKim/Universal_Robots_ROS_Driver.git src/Universal_Robots_ROS_Driver
+mkdir -p robot_ws/src && cd robot_ws
+git clone https://github.com/yaesolKim/robotiq.git src/robotiq
+git clone https://github.com/EwhaGlab/dual_ur_robotiq.git src/dual_ur_robotiq
+git clone https://github.com/yaesolKim/Universal_Robots_ROS_Driver.git src/Universal_Robots_ROS_Driver
 ```
 
 <!--
@@ -26,19 +26,19 @@ $ git clone https://github.com/ros-controls/ros_controllers.git src/ros_controll
 
 2. Install the dependencies
 ```
-$ sudo apt update -qq
-$ rosdep update
-$ rosdep install --from-paths src --ignore-src -y
+sudo apt update -qq
+rosdep update
+rosdep install --from-paths src --ignore-src -y
 ```
 
 3. Build the workspace
 ```
-$ catkin_make
+catkin_make
 ```
 
 4. Activate the workspace (ie: source it)
 ```
-$ source devel/setup.bash
+source devel/setup.bash
 ```
 
 
