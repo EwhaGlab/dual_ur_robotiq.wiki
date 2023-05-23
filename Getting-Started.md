@@ -42,16 +42,3 @@ $ source devel/setup.bash
 ```
 
 
-
-## Enables UR5e robot remote control
-I tried to follow the UR ROS package description ([here](https://github.com/UniversalRobots/Universal_Robots_ROS_Driver)), but robot PC keep shows "external control connection refused". Instead of using this method, I followed the method [here](https://www.clearpathrobotics.com/assets/guides/melodic/ur/ur_e_setup/ros.html).  
-
-## Network Setup   
-
-1. [Router Setup](https://github.com/EwhaGlab/dual_ur_robotiq/wiki/Network-Router-Setup)   
-2. [ROS_MASTER PC Setup](https://github.com/EwhaGlab/dual_ur_robotiq/wiki/PC-Network-Setup)   
-3. [UR5e Setup](https://github.com/EwhaGlab/dual_ur_robotiq/wiki/UR5e-Network-Setup)
-3. [Robotiq gripper Setup](https://github.com/EwhaGlab/dual_ur_robotiq/wiki/Gripper-Network-Setup)
-
-
-
