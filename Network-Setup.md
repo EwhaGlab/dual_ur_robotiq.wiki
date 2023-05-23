@@ -13,7 +13,7 @@ We use the IP address `192.168.1.X` space for the connection. Current IP setup i
 
 2. Change the IP address in Advanced Setup > LAN Setup to `192.168.1.1`.
 
-    <img src = "https://user-images.githubusercontent.com/6389003/139819175-39b664de-fa9a-4f4c-827b-b5b04a05d7fc.png" width=300>  
+    <img src = "https://user-images.githubusercontent.com/6389003/139819175-39b664de-fa9a-4f4c-827b-b5b04a05d7fc.png" width=400>  
 
 3. Click **Save** and **Apply**.
 
