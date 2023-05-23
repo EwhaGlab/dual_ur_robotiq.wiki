@@ -4,7 +4,7 @@ Currently all the setups are done in wired connection. Router with more than 5 p
 
 We use the IP address `192.168.1.X` space for the connection. Current IP setup is as below.
 
-<img src = "https://github.com/EwhaGlab/dual_ur_robotiq/blob/ac05c245f872111933111e6f6e45e9faa80b3169/etc/img/network_setup.jpg" width=60%>  
+<img src = "https://github.com/EwhaGlab/dual_ur_robotiq/blob/ac05c245f872111933111e6f6e45e9faa80b3169/etc/img/network_setup.jpg" width=600>  
 
 
 ## Router Setup
@@ -13,7 +13,7 @@ We use the IP address `192.168.1.X` space for the connection. Current IP setup i
 
 2. Change the IP address in Advanced Setup > LAN Setup to `192.168.1.1`.
 
-    <img src = "https://user-images.githubusercontent.com/6389003/139819175-39b664de-fa9a-4f4c-827b-b5b04a05d7fc.png" width="50%" height="50%">  
+    <img src = "https://user-images.githubusercontent.com/6389003/139819175-39b664de-fa9a-4f4c-827b-b5b04a05d7fc.png" width=300>  
 
 3. Click **Save** and **Apply**.
 
