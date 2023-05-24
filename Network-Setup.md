@@ -27,9 +27,9 @@ Once it is applied, you will now be able to access the router with the address `
 
 	|  Address           | Netmask         | Gateway         |
 	|  :---------------: | :-------------: | :-------------: |
-	|  192.168.1.*2*     |  255.255.255.0  |  192.168.1.1     |
+	|  192.168.1.**2**     |  255.255.255.0  |  192.168.1.1     |
 
-3. Add following lines to ~/.bashrc:  
+3. Add the following lines to ~/.bashrc:  
     ```sh
     export ROS_IP=192.168.1.2
     export ROS_MASTER_URI=http://$ROS_IP:11311
@@ -44,7 +44,7 @@ Once it is applied, you will now be able to access the router with the address `
 
 2. Change the IP address using **Robotiq User Interface software**. 
     
-    You can find the software in [here](https://robotiq.com/products/3-finger-adaptive-robot-gripper), Download files > Universal Robots > Software > Robotiq User Interface.
+    You can find the software [here](https://robotiq.com/products/3-finger-adaptive-robot-gripper), [Download files > Universal Robots > Software > Robotiq User Interface].
 
     ![image002](https://user-images.githubusercontent.com/6389003/152950855-85719cf4-11e4-47ef-a44c-4f735226e14e.png)
   
