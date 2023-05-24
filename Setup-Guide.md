@@ -1,13 +1,13 @@
 # Setup Guide
-These setups only need to be done **once**, initially. Please use this page for troubleshooting and when robot moving. 
+These setups only need to be done **once**, initially. Please use this page for troubleshooting or re-setup. 
 
 ## Network Setup
 
-We use the IP address `192.168.1.X` space for the connection. Current IP setup is as below.
+We use the IP address `192.168.1.X` space for the connection. The current IP setup is as below.
 
-<img src = "https://github.com/EwhaGlab/dual_ur_robotiq/blob/ac05c245f872111933111e6f6e45e9faa80b3169/etc/img/network_setup.jpg" width=600>  
+<img src = "https://github.com/EwhaGlab/dual_ur_robotiq/blob/main/etc/img/network_setup.png" width=600>  
 
-Please refer the page **[Network Setup](https://github.com/EwhaGlab/dual_ur_robotiq/wiki/Network-Setup)** for more details. 
+Please refer to the page **[Network Setup](https://github.com/EwhaGlab/dual_ur_robotiq/wiki/Network-Setup)** for more details. 
 
 
 ## UR5e Setup for Remote Control
