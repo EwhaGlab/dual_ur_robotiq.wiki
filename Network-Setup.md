@@ -4,7 +4,7 @@ Currently all the setups are done in wired connection. Router with more than 5 p
 
 We use the IP address `192.168.1.X` space for the connection. Current IP setup is as below.
 
-<img src = "https://github.com/EwhaGlab/dual_ur_robotiq/blob/ac05c245f872111933111e6f6e45e9faa80b3169/etc/img/network_setup.jpg" width=600>  
+<img src = "https://github.com/EwhaGlab/dual_ur_robotiq/blob/main/etc/img/network_setup.png" width=700>  
 
 
 ## Router Setup
