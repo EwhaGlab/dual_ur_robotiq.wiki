@@ -8,7 +8,8 @@ This wiki aims to give the information needed to use the dual arm ros package fo
 <!-- 2. [Control Single Arm](https://github.com/EwhaGlab/dual_ur_robotiq/wiki/Single-Arm-Control)  -->
 <!-- 3. [Control Dual arm](https://github.com/EwhaGlab/dual_ur_robotiq/wiki/Dual-Arm-Control)  -->
 
-Note that the `main` branch is up-to-date with `sim-devel` branch. 
 
 ## Development-level
+
+Note that the `main` branch is up-to-date with `sim-devel` branch. 
 
