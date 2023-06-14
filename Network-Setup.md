@@ -38,7 +38,7 @@ Once it is applied, you will now be able to access the router with the address `
 
 1. Open the USB 2.0 cover in the gripper and connect the gripper and PC using a USB cable,  
 
-    ![image001](https://user-images.githubusercontent.com/6389003/152950755-ea4ffbbb-6ad3-4ae2-a8df-dee0bf5a8cba.png)
+    <img src = "https://github.com/EwhaGlab/dual_ur_robotiq/blob/main/etc/img/gripper_usb.png" width=500>  
 
 2. Change the IP address using **Robotiq User Interface software**. 
     
