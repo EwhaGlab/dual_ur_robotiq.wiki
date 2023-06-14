@@ -1,4 +1,3 @@
-# Setup Guide
 These setups only need to be done **once**, initially. Please use this page for troubleshooting or re-setup. 
 
 ## Network Setup
