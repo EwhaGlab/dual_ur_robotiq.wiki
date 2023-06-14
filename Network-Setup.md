@@ -1,5 +1,3 @@
-# Network Setup
-
 Currently all the setups are done in wired connection. Router with more than 5 ports is required. 
 
 We use the IP address `192.168.1.X` space for the connection. Current IP setup is as below.
