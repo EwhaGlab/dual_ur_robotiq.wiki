@@ -27,3 +27,8 @@ rosrun robotiq_3f_gripper_control Robotiq3FGripperSimpleController.py __ns:=/lef
 Press `a` for the activation. 
 
 ## Demo
+[The demo code](https://github.com/EwhaGlab/dual_ur_robotiq/blob/execution-devel/bimanual_manipulation/src/command_robot_example.cpp) shows multiple methods to command the robot via MoveIt!. See the comments in the file. 
+
+```commandline
+rosrun bimanual_manipulation command_robot_example
+```
